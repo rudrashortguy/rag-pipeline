@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) is a powerful technique that combines
+retrieval-based and generation-based approaches to improve the quality of AI responses.
+
+Key benefits of RAG:
+1. Improved accuracy through relevant context
+2. Reduced hallucinations
+3. Access to external knowledge sources
+4. Up-to-date information without retraining
+
+The RAG pipeline consists of three main stages:
+- Document ingestion and chunking
+- Hybrid search (dense + sparse)
+- Context-enhanced generation
